@@ -1,4 +1,4 @@
-#**la potenciación **
+# **la potenciación**
 
 
 La potenciación es una multiplicación de varios factores iguales, al igual que la multiplicación es una suma de varios sumandos iguales, (la potenciación se considera una multiplicación abreviada).
