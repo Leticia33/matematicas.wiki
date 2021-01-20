@@ -3,4 +3,4 @@ Welcome to the matematicas wiki!
 
 TEMAS:
 1. [TEOREMA DE OITAGORAS](https://github.com/Leticia33/matematicas/wiki/EL-TEOREMA-DE-PITAGORAS)
-[LA POTENCIACION](https://github.com/Leticia33/matematicas/wiki/LA-POTENCIACI%C3%93N)
+2. [LA POTENCIACION](https://github.com/Leticia33/matematicas/wiki/LA-POTENCIACI%C3%93N)
