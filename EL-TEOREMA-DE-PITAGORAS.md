@@ -55,6 +55,8 @@ Este teorema es utilizado en una gran cantidad de situaciones para hallar medida
 * Sin embargo, su máxima aplicación se da en la Trigonometría, ya que por medio de él podemos determinar el seno, el coseno y la tangente de cualquier triángulo rectángulo.
 
 
+[Contenido audiovisual ](https://www.youtube.com/watch?v=2yfkEAt2ew0&feature=youtu.be)
+
 
 
 
