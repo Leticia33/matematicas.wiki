@@ -1,4 +1,4 @@
-Welcome to the matematicas wiki!
+BIENVENIDOS A LA CLASE DE MATEMATICAS
 
 
 TEMAS:
