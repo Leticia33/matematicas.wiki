@@ -57,6 +57,6 @@ Este teorema es utilizado en una gran cantidad de situaciones para hallar medida
 
 [Contenido audiovisual ](https://www.youtube.com/watch?v=2yfkEAt2ew0&feature=youtu.be)
 
-![[Contenido audiovisual ](https://www.youtube.com/watch?v=2yfkEAt2ew0&feature=youtu.be)](https://vignette.wikia.nocookie.net/logopedia/images/0/0f/YouTube_iOS_App_Logo_2015.png/revision/latest?cb=20181127033522)
+[![](https://vignette.wikia.nocookie.net/logopedia/images/0/0f/YouTube_iOS_App_Logo_2015.png/revision/latest?cb=20181127033522)](https://www.youtube.com/watch?v=2yfkEAt2ew0&feature=youtu.be)
 
 [CASA](https://github.com/Leticia33/matematicas/wiki/Casa)
